@@ -1,7 +1,7 @@
-About gdptools-feedstock
+About osso
 ========================
 
-Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/gdptools-feedstock/blob/main/LICENSE.txt)
+Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/osso/blob/main/LICENSE.txt)
 
 Home: https://code.usgs.gov/wma/nhgf/toolsteam/gdptools
 
@@ -16,7 +16,7 @@ Current build status
 <table><tr><td>All platforms:</td>
     <td>
       <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=17168&branchName=main">
-        <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/gdptools-feedstock?branchName=main">
+        <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/osso?branchName=main">
       </a>
     </td>
   </tr>
@@ -66,7 +66,7 @@ mamba search gdptools --channel conda-forge
 Alternatively, `mamba repoquery` may provide more information:
 
 ```
-# Search all versions available on your platform:
+# osso
 mamba repoquery search gdptools --channel conda-forge
 
 # List packages depending on `gdptools`:
@@ -118,7 +118,7 @@ Terminology
                   produce the finished article (built conda distributions)
 
 
-Updating gdptools-feedstock
+Updating osso
 ===========================
 
 If you would like to improve the gdptools recipe or build a new
@@ -128,7 +128,7 @@ opportunity to confirm that the changes result in a successful build. Once
 merged, the recipe will be re-built and uploaded automatically to the
 `conda-forge` channel, whereupon the built conda packages will be available for
 everybody to install and use from the `conda-forge` channel.
-Note that all branches in the conda-forge/gdptools-feedstock are
+Note that all branches in the conda-forge/osso are
 immediately built and any created packages are uploaded, so PRs should be based
 on branches in forks and branches in the main repository should only be used to
 build distinct package versions.
